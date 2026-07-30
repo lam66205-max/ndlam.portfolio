@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Duy Lâm | Portfolio - Media & Video Editor</title>
+  <meta name="description" content="Portfolio của Nguyễn Duy Lâm - Sinh viên Trường Đại học Ngoại thương, CTV Game Video Editor, Biên tập & Sản xuất nội dung Đa phương tiện.">
+  
+  <!-- Google Fonts & FontAwesome icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-container">
+      <a href="#hero" class="nav-brand">
+        <span class="badge-dot"></span> Nguyễn Duy Lâm
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link"><i class="fa-solid fa-house"></i> Trang chủ</a></li>
+        <li><a href="#about" class="nav-link">Về bản thân</a></li>
+        <li><a href="#experience" class="nav-link">Kinh nghiệm</a></li>
+        <li><a href="#extracurricular" class="nav-link">Hoạt động</a></li>
+        <li><a href="#video-portfolio" class="nav-link">Video Portfolio</a></li>
+        <li><a href="#photo-portfolio" class="nav-link">Photo & Graphic</a></li>
+        <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <!-- Background Decorative Icons (Random Layout & Varied Sizes - Background Layer) -->
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 4%; left: 1%; width: 135px; transform: rotate(-18deg);">
+    <img src="icon/phim.png" alt="" class="bg-deco-icon" style="top: 6%; right: 2%; width: 140px; transform: rotate(15deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="top: 35%; left: 1%; width: 65px; transform: rotate(10deg);">
+    <img src="icon/mũ.png" alt="" class="bg-deco-icon" style="top: 30%; right: 2%; width: 110px; transform: rotate(-12deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 15%; left: 15%; width: 55px;">
+    <img src="icon/máy tính.png" alt="" class="bg-deco-icon" style="bottom: 8%; left: 2%; width: 125px; transform: rotate(-8deg);">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="bottom: 12%; right: 2%; width: 95px; transform: rotate(22deg);">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 55%; right: 1%; width: 60px; transform: rotate(-15deg);">
+    <img src="icon/ảnh.png" alt="" class="bg-deco-icon" style="top: 60%; left: 2%; width: 105px; transform: rotate(14deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="bottom: 4%; right: 18%; width: 115px; transform: rotate(-20deg);">
+    <img src="icon/mũ.png" alt="" class="bg-deco-icon" style="bottom: 2%; left: 18%; width: 85px; transform: rotate(8deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 80%; right: 2%; width: 45px;">
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-graduation-cap"></i> Đại học Ngoại thương (FTU)
+      </div>
+      <h1 class="hero-title">
+        Nguyễn <span>Duy Lâm</span>
+      </h1>
+      <p class="hero-bio">
+        Sinh viên Trường Đại học Ngoại thương đam mê truyền thông và sản xuất nội dung đa phương tiện. Có kinh nghiệm trong xây dựng kịch bản, quay dựng video, chụp ảnh và thiết kế ấn phẩm truyền thông.
+      </p>
+      <div class="hero-actions">
+        <a href="#video-portfolio" class="btn-primary">
+          <i class="fa-solid fa-play"></i> Xem Video Portfolio
+        </a>
+        <a href="#photo-portfolio" class="btn-primary">
+          <i class="fa-solid fa-images"></i> Xem Photo & Graphic Portfolio
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <h4>FTU</h4>
+          <p>Kinh tế Quốc tế</p>
+        </div>
+        <div class="stat-item">
+          <h4>Media</h4>
+          <p>Chụp, Quay, Dựng, Design</p>
+        </div>
+        <div class="stat-item">
+          <h4>20+</h4>
+          <p>Ấn phẩm truyền thông trong 6 tháng thực tập</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-wrapper">
+        <img src="avatar.jpg" alt="Nguyễn Duy Lâm" class="avatar-img">
+      </div>
+      <div class="floating-badge badge-ftu">
+        <i class="fa-solid fa-building-columns"></i>
+        <div>
+          <div style="font-size: 0.75rem; color: var(--text-muted)">Sinh viên</div>
+          <div>FTU Hanoi</div>
+        </div>
+      </div>
+      <div class="floating-badge badge-exp">
+        <i class="fa-solid fa-film"></i>
+        <div>
+          <div style="font-size: 0.75rem; color: var(--text-muted)">Chuyên môn</div>
+          <div>Video & Photograph</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="section" id="about">
+    <!-- Background Decorative Icons (Random Layout & Varied Sizes) -->
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 4%; left: 6%; width: 70px; transform: rotate(-15deg);">
+    <img src="icon/mũ.png" alt="" class="bg-deco-icon" style="top: 10%; right: 10%; width: 145px; transform: rotate(10deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="top: 45%; right: 4%; width: 110px; transform: rotate(-12deg);">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="top: 38%; left: 2%; width: 125px; transform: rotate(20deg);">
+    <img src="icon/máy tính.png" alt="" class="bg-deco-icon" style="top: 85%; left: 38%; width: 100px; transform: rotate(-5deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="top: 76%; left: 4%; width: 135px; transform: rotate(-12deg);">
+    <img src="icon/ảnh.png" alt="" class="bg-deco-icon" style="top: 80%; right: 6%; width: 115px; transform: rotate(14deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 22%; left: 45%; width: 55px;">
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 15%; left: 20%; width: 90px; transform: rotate(-18deg);">
+    <img src="icon/phim.png" alt="" class="bg-deco-icon" style="top: 60%; right: 25%; width: 105px; transform: rotate(15deg);">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 92%; right: 40%; width: 65px; transform: rotate(-10deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 68%; left: 22%; width: 50px;">
+
+    <div class="section-header">
+      <span class="section-tag">Tổng quan</span>
+      <h2 class="section-title">Về Bản Thân & Học Vấn</h2>
+      <p class="section-subtitle">Luôn chủ động, sáng tạo và chú trọng tính thẩm mỹ cũng như hiệu quả truyền tải của mỗi sản phẩm media.</p>
+    </div>
+
+    <div class="about-grid">
+      <!-- Học vấn (Text box ngang với Đường kẻ thời gian ngang) -->
+      <div class="about-card">
+        <h3 class="card-heading">
+          <i class="fa-solid fa-graduation-cap"></i> Học Vấn
+        </h3>
+        <div class="edu-horizontal-timeline">
+          <div class="edu-h-line"></div>
+          
+          <!-- Trạm 1: THPT -->
+          <div class="edu-h-item">
+            <div class="edu-h-dot"></div>
+            <div class="edu-h-content">
+              <span class="edu-year"><i class="fa-regular fa-calendar-check"></i> 2020 – 2023</span>
+              <h4 class="edu-school">THPT Chuyên Lê Quý Đôn</h4>
+              <p class="edu-major">Tỉnh Điện Biên</p>
+            </div>
+          </div>
+
+          <!-- Trạm 2: Đại học Ngoại thương -->
+          <div class="edu-h-item active">
+            <div class="edu-h-dot"></div>
+            <div class="edu-h-content">
+              <span class="edu-year"><i class="fa-regular fa-calendar-check"></i> 2023 – NAY</span>
+              <h4 class="edu-school">Trường Đại học Ngoại thương</h4>
+              <p class="edu-major">Chuyên ngành Kinh tế Quốc tế</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kỹ năng (Text box ngang tương đương) -->
+      <div class="about-card">
+        <h3 class="card-heading">
+          <i class="fa-solid fa-wand-magic-sparkles"></i> Kỹ Năng
+        </h3>
+        <div class="skills-horizontal-layout">
+          <!-- Kỹ năng chuyên môn -->
+          <div class="skills-block">
+            <span class="sub-block-title"><i class="fa-solid fa-check-double"></i> Kỹ năng chuyên môn</span>
+            <div class="skills-list">
+              <span class="skill-tag">Biên tập nội dung truyền thông</span>
+              <span class="skill-tag">Thiết kế ấn phẩm</span>
+              <span class="skill-tag">Sử dụng máy ảnh</span>
+              <span class="skill-tag">Kỹ năng quay – dựng phim</span>
+              <span class="skill-tag">Làm việc nhóm</span>
+              <span class="skill-tag">Tổ chức sự kiện</span>
+            </div>
+          </div>
+
+          <!-- Công cụ phần mềm -->
+          <div class="tools-block">
+            <span class="sub-block-title"><i class="fa-solid fa-laptop-code"></i> Công cụ phần mềm</span>
+            <div class="tools-grid-h">
+              <div class="tool-item">
+                <img src="logo capcut.png" alt="CapCut" class="tool-img">
+                CapCut
+              </div>
+              <div class="tool-item">
+                <img src="logo lightroom.png" alt="Lightroom" class="tool-img">
+                Lightroom
+              </div>
+              <div class="tool-item">
+                <img src="logo ai.png" alt="Illustrator" class="tool-img">
+                Illustrator
+              </div>
+              <div class="tool-item">
+                <img src="canva.jfif" alt="Canva" class="tool-img">
+                Canva
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section" id="experience">
+    <!-- Background Decorative Icons (Random Layout & Varied Sizes) -->
+    <img src="icon/máy tính.png" alt="" class="bg-deco-icon" style="top: 6%; left: 4%; width: 140px; transform: rotate(-10deg);">
+    <img src="icon/phim.png" alt="" class="bg-deco-icon" style="top: 60%; left: 2%; width: 115px; transform: rotate(15deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="top: 8%; right: 5%; width: 150px; transform: rotate(12deg);">
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 65%; right: 3%; width: 120px; transform: rotate(-15deg);">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="top: 42%; left: 32%; width: 80px; transform: rotate(-20deg);">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 18%; right: 28%; width: 65px; transform: rotate(18deg);">
+    <img src="icon/mũ.png" alt="" class="bg-deco-icon" style="top: 80%; left: 20%; width: 95px; transform: rotate(-8deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="top: 30%; right: 12%; width: 85px; transform: rotate(14deg);">
+    <img src="icon/ảnh.png" alt="" class="bg-deco-icon" style="top: 85%; right: 28%; width: 100px; transform: rotate(22deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 48%; right: 45%; width: 50px;">
+
+    <div class="section-header">
+      <span class="section-tag">Thực tế</span>
+      <h2 class="section-title">Kinh Nghiệm Làm Việc</h2>
+      <p class="section-subtitle">Kinh nghiệm thực hiện nội dung truyền thông đa phương tiện trong môi trường giáo dục chuyên nghiệp.</p>
+    </div>
+
+    <div class="experience-card">
+      <div class="exp-grid">
+        <div class="exp-content">
+          <div class="card-header-flex">
+            <div>
+              <h3 class="org-role">Thực tập sinh truyền thông</h3>
+              <div class="org-name">
+                <i class="fa-solid fa-school"></i> Trường Phổ thông Liên cấp Olympia
+              </div>
+            </div>
+            <span class="date-badge"><i class="fa-regular fa-calendar-check"></i> 1/2026 – 7/2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Sáng tạo nội dung và biên tập bài viết cho fanpage Facebook, đảm bảo thống nhất thông điệp và hình ảnh thương hiệu của nhà trường.</li>
+            <li>Thiết kế ấn phẩm truyền thông phục vụ các chiến dịch tuyển sinh, sự kiện lớn và hoạt động trải nghiệm của học sinh.</li>
+            <li>Quay, chụp và dựng video truyền thông, phối hợp trực tiếp với bộ phận Marketing để sản xuất nội dung đa phương tiện chất lượng cao.</li>
+            <li>Hỗ trợ triển khai truyền thông sự kiện, phối hợp nhịp nhàng với nhiều bộ phận liên quan để hoàn thành sản phẩm đúng tiến độ cam kết.</li>
+          </ul>
+        </div>
+        <div class="exp-media">
+          <img src="trường olympia.jpg" alt="Trường Phổ thông Liên cấp Olympia" class="exp-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extracurricular Activities Section -->
+  <section class="section" id="extracurricular">
+    <!-- Background Decorative Icons (Random Layout & Varied Sizes) -->
+    <img src="icon/ảnh.png" alt="" class="bg-deco-icon" style="top: 5%; left: 3%; width: 135px; transform: rotate(-12deg);">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 68%; left: 6%; width: 75px; transform: rotate(18deg);">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="top: 6%; right: 4%; width: 120px; transform: rotate(-15deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 48%; left: 42%; width: 65px;">
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 62%; right: 10%; width: 130px; transform: rotate(14deg);">
+    <img src="icon/mũ.png" alt="" class="bg-deco-icon" style="top: 32%; right: 2%; width: 105px; transform: rotate(-10deg);">
+    <img src="icon/phim.png" alt="" class="bg-deco-icon" style="top: 25%; left: 18%; width: 95px; transform: rotate(20deg);">
+    <img src="icon/máy tính.png" alt="" class="bg-deco-icon" style="top: 85%; left: 30%; width: 110px; transform: rotate(-12deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="top: 78%; right: 38%; width: 80px; transform: rotate(15deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="top: 40%; left: 8%; width: 100px; transform: rotate(-18deg);">
+
+    <div class="section-header">
+      <h2 class="section-title">Hoạt Động Ngoại Khóa</h2>
+    </div>
+
+    <!-- Act 1 -->
+    <div class="activity-card">
+      <div class="act-grid">
+        <div class="act-content">
+          <div class="card-header-flex">
+            <div>
+              <h3 class="org-role">Thành viên Ban Tư tưởng - Văn hóa</h3>
+              <div class="org-name">
+                <i class="fa-solid fa-users"></i> Đoàn Thanh niên Trường Đại học Ngoại thương
+              </div>
+            </div>
+            <span class="date-badge"><i class="fa-regular fa-calendar-check"></i> 2023 – 2024</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Phụ trách công tác truyền thông nội bộ hiệu quả cho hơn 200 thành viên tổ chức.</li>
+            <li>Lên ý tưởng, lên lịch xuất bản và biên tập nội dung độc đáo cho fanpage "Chuyện nhà FYU" (thu hút 2.4K+ người theo dõi).</li>
+            <li>Thiết kế trọn bộ nhận diện chương trình Tập huấn FYU 2024 "Đoàn tụ" cùng thiết kế áo đồng phục chính thức của Ban.</li>
+          </ul>
+        </div>
+        <div class="act-media-gallery">
+          <div class="act-media-item">
+            <img src="đtn.jpg" alt="Đoàn Thanh niên Trường Đại học Ngoại thương" class="act-img">
+          </div>
+          <div class="act-media-item">
+            <img src="bttg.jpg" alt="Ban Tư tưởng - Văn hóa FYU" class="act-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Portfolio Section -->
+  <section class="section" id="video-portfolio">
+    <!-- Background Decorative Icons (Random Layout & Varied Sizes) -->
+    <img src="icon/phim.png" alt="" class="bg-deco-icon" style="top: 2%; left: 2%; width: 150px; transform: rotate(-15deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="top: 22%; left: 1%; width: 115px; transform: rotate(14deg);">
+    <img src="icon/máy tính.png" alt="" class="bg-deco-icon" style="top: 60%; left: 1%; width: 140px; transform: rotate(-10deg);">
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 3%; right: 3%; width: 130px; transform: rotate(18deg);">
+    <img src="icon/phim.png" alt="" class="bg-deco-icon" style="top: 35%; right: 2%; width: 125px; transform: rotate(-12deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 70%; right: 4%; width: 70px;">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 12%; left: 42%; width: 60px; transform: rotate(12deg);">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="top: 86%; left: 3%; width: 90px; transform: rotate(-15deg);">
+    <img src="icon/ảnh.png" alt="" class="bg-deco-icon" style="top: 88%; right: 2%; width: 110px; transform: rotate(10deg);">
+    <img src="icon/mũ.png" alt="" class="bg-deco-icon" style="top: 45%; left: 38%; width: 95px; transform: rotate(-8deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="top: 50%; right: 38%; width: 105px; transform: rotate(15deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 28%; right: 22%; width: 50px;">
+    <img src="icon/máy tính.png" alt="" class="bg-deco-icon" style="top: 92%; left: 40%; width: 100px; transform: rotate(-5deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="top: 78%; left: 25%; width: 85px; transform: rotate(20deg);">
+
+    <div class="section-header">
+      <span class="section-tag">Sản phẩm tiêu biểu</span>
+      <h2 class="section-title">Video Portfolio</h2>
+      <p class="section-subtitle">Các sản phẩm video truyền thông đa dạng.</p>
+    </div>
+
+    <!-- Video Grid -->
+    <div class="portfolio-grid" id="video-grid">
+
+      <!-- Card 1: Glocal Career #6 -->
+      <div class="project-card" data-group="media" onclick="openVideoModal('glocal career thumbnail.png', 'Glocal Career #6 – The Olympia Schools', 'Reels thuộc series Glocal Career – chuỗi series về các hoạt động hướng nghiệp thực tế dành cho học sinh Trường Phổ thông Liên cấp Olympia. Video mang đến góc nhìn gần gũi, chân thực về hành trình khám phá nghề nghiệp của học sinh.', 'Kịch bản, Quay & Dựng', false, 'https://www.facebook.com/share/v/1JxssjzeAe/')">
+        <div class="card-media">
+          <img src="glocal career thumbnail.png" alt="Glocal Career #6">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">Glocal Career #6</h3>
+          <p class="card-desc">Series Reels về hoạt động hướng nghiệp thực tế dành cho học sinh The Olympia Schools – chân thực, gần gũi và truyền cảm hứng.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/v/1JxssjzeAe/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-user-pen"></i> Kịch bản, Quay & Dựng</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 3: Series K12 Cất cánh -->
+      <div class="project-card" data-group="media" onclick="openVideoModal('ha khanh.png', 'Series K12 Cất cánh – The Olympia Schools', 'Series 4 video truyền thông ngắn truyền cảm hứng K12 Cất cánh dành cho học sinh Trường Phổ thông Liên cấp Olympia.', 'Quay & Dựng Video', false, [
+        { title: 'Tập 1', url: 'https://www.facebook.com/share/v/1HnmgCo1wn/' },
+        { title: 'Tập 2', url: 'https://www.facebook.com/share/v/1HcjrTwbYh/' },
+        { title: 'Tập 3', url: 'https://www.facebook.com/share/v/1Lu2zDYGfL/' },
+        { title: 'Tập 4', url: 'https://www.facebook.com/share/v/19MbvmS7UZ/' }
+      ])">
+        <div class="card-media">
+          <img src="ha khanh.png" alt="Series K12 Cất cánh">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">Series K12 Cất cánh</h3>
+          <p class="card-desc">Series 4 video truyền thông ngắn truyền cảm hứng dành cho học sinh Trường Phổ thông Liên cấp Olympia.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <span class="series-label"><i class="fa-brands fa-facebook"></i> Xem 4 tập trên Facebook:</span>
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/v/1HnmgCo1wn/" target="_blank" rel="noopener noreferrer" class="series-btn"><i class="fa-solid fa-play"></i> Tập 1</a>
+              <a href="https://www.facebook.com/share/v/1HcjrTwbYh/" target="_blank" rel="noopener noreferrer" class="series-btn"><i class="fa-solid fa-play"></i> Tập 2</a>
+              <a href="https://www.facebook.com/share/v/1Lu2zDYGfL/" target="_blank" rel="noopener noreferrer" class="series-btn"><i class="fa-solid fa-play"></i> Tập 3</a>
+              <a href="https://www.facebook.com/share/v/19MbvmS7UZ/" target="_blank" rel="noopener noreferrer" class="series-btn"><i class="fa-solid fa-play"></i> Tập 4</a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-video"></i> Quay & Dựng Video</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card: [K12 Cất cánh] Tập 5: Ngô Khánh Vy -->
+      <div class="project-card" data-group="media" onclick="openVideoModal('khanhvy.png', '[K12 Cất cánh] ĐIỂM ĐẾN TIẾP THEO – BẠN CHỌN ĐÂU? | TẬP 5: NGÔ KHÁNH VY', 'Reels Tập 5 thuộc series K12 Cất cánh – điểm đến tiếp theo của học sinh Ngô Khánh Vy Trường Phổ thông Liên cấp Olympia.', 'Quay & Dựng Video', false, 'https://www.facebook.com/share/r/1Bd1UsfmwH/')">
+        <div class="card-media">
+          <img src="khanhvy.png" alt="[K12 Cất cánh] Tập 5: Ngô Khánh Vy">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">[K12 Cất cánh] ĐIỂM ĐẾN TIẾP THEO – BẠN CHỌN ĐÂU? | TẬP 5: NGÔ KHÁNH VY</h3>
+          <p class="card-desc">Reels Tập 5 thuộc series K12 Cất cánh – điểm đến tiếp theo của học sinh Ngô Khánh Vy Trường Phổ thông Liên cấp Olympia.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/r/1Bd1UsfmwH/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-video"></i> Quay & Dựng Video</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card: Olympia Parents’ Voice -->
+      <div class="project-card" data-group="media" onclick="openVideoModal('parentsvoice.png', '[Olympia Parents’ Voice] BA MẸ ĐANG TÌM KIẾM ĐIỀU GÌ KHI CHỌN TRƯỜNG CHO CON?', 'Video thuộc chuỗi Olympia Parents’ Voice – chia sẻ từ các bậc phụ huynh về tiêu chí chọn môi trường giáo dục cho con tại Trường Phổ thông Liên cấp Olympia.', 'Quay & Dựng Video', false, 'https://www.facebook.com/share/v/1DYUFqgWsd/')">
+        <div class="card-media">
+          <img src="parentsvoice.png" alt="[Olympia Parents’ Voice] BA MẸ ĐANG TÌM KIẾM ĐIỀU GÌ KHI CHỌN TRƯỜNG CHO CON?">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">[Olympia Parents’ Voice] BA MẸ ĐANG TÌM KIẾM ĐIỀU GÌ KHI CHỌN TRƯỜNG CHO CON?</h3>
+          <p class="card-desc">Video thuộc chuỗi Olympia Parents’ Voice – chia sẻ từ các bậc phụ huynh về tiêu chí chọn môi trường giáo dục cho con tại Trường Phổ thông Liên cấp Olympia.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/v/1DYUFqgWsd/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-video"></i> Quay & Dựng Video</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card: Tết của tuổi 18 -->
+      <div class="project-card" data-group="media" onclick="openVideoModal('tet.png', 'TẾT CỦA TUỔI 18 - TẾT CUỐI CÙNG CỦA THỜI HỌC SINH', 'Sản phẩm video truyền thông đầy lắng đọng về Tết của tuổi 18 – cái Tết cuối cùng dưới mái trường học sinh.', 'Quay & Dựng Video', false, 'https://www.facebook.com/share/v/18tMEiJusV/')">
+        <div class="card-media">
+          <img src="tet.png" alt="TẾT CỦA TUỔI 18 - TẾT CUỐI CÙNG CỦA THỜI HỌC SINH">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">TẾT CỦA TUỔI 18 - TẾT CUỐI CÙNG CỦA THỜI HỌC SINH</h3>
+          <p class="card-desc">Sản phẩm video truyền thông đầy lắng đọng về Tết của tuổi 18 – cái Tết cuối cùng dưới mái trường học sinh.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/v/18tMEiJusV/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-video"></i> Quay & Dựng Video</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- Photo & Graphic Portfolio Section -->
+  <section class="section" id="photo-portfolio">
+    <!-- Background Decorative Icons (Random Layout & Varied Sizes) -->
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="top: 2%; left: 2%; width: 160px; transform: rotate(-12deg);">
+    <img src="icon/ảnh.png" alt="" class="bg-deco-icon" style="top: 20%; left: 1%; width: 130px; transform: rotate(15deg);">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="top: 45%; left: 1%; width: 120px; transform: rotate(-18deg);">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 70%; left: 3%; width: 80px; transform: rotate(12deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="top: 90%; left: 2%; width: 135px; transform: rotate(14deg);">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="top: 2%; right: 2%; width: 115px; transform: rotate(14deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="top: 22%; right: 2%; width: 145px; transform: rotate(-10deg);">
+    <img src="icon/ảnh.png" alt="" class="bg-deco-icon" style="top: 50%; right: 2%; width: 125px; transform: rotate(16deg);">
+    <img src="icon/mũ.png" alt="" class="bg-deco-icon" style="top: 75%; right: 2%; width: 130px; transform: rotate(-14deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 38%; left: 45%; width: 65px;">
+    <img src="icon/phim.png" alt="" class="bg-deco-icon" style="top: 15%; left: 25%; width: 100px; transform: rotate(10deg);">
+    <img src="icon/máy tính.png" alt="" class="bg-deco-icon" style="top: 60%; right: 35%; width: 110px; transform: rotate(-15deg);">
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 85%; right: 25%; width: 105px; transform: rotate(18deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="top: 92%; right: 3%; width: 95px; transform: rotate(-8deg);">
+
+    <div class="section-header">
+      <span class="section-tag">Ấn phẩm & Nhiếp ảnh</span>
+      <h2 class="section-title">Photo & Graphic Portfolio</h2>
+      <p class="section-subtitle">Ấn phẩm thiết kế đồ họa và bộ ảnh nhiếp ảnh sự kiện.</p>
+    </div>
+
+    <!-- Photo Tabs -->
+    <div class="portfolio-tabs">
+      <button class="tab-btn active" data-target="all" data-category="photo">Tất cả ấn phẩm</button>
+      <button class="tab-btn" data-target="design" data-category="photo">Thiết kế truyền thông</button>
+      <button class="tab-btn" data-target="photography" data-category="photo">Nhiếp ảnh</button>
+    </div>
+
+    <!-- Photo Grid -->
+    <div class="portfolio-grid" id="photo-grid">
+
+      <!-- Photo 3 -->
+      <div class="project-card" data-group="design" onclick="openPhotoModal('thumbnail bản sắc việt.jpg', 'NHỮNG CÂU HỎI DẪN LỐI OLYMPIANS TRÊN HÀNH TRÌNH BỒI ĐẮP BẢN SẮC VIỆT', 'Ấn phẩm truyền thông chia sẻ góc nhìn và câu hỏi dẫn lối cho học sinh Olympia trên hành trình tìm kiếm và bồi đắp bản sắc Việt.', 'Graphic Designer', 'https://www.facebook.com/share/p/19SnHvKqM8/')">
+        <div class="card-media">
+          <img src="thumbnail bản sắc việt.jpg" alt="NHỮNG CÂU HỎI DẪN LỐI OLYMPIANS TRÊN HÀNH TRÌNH BỒI ĐẮP BẢN SẮC VIỆT">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">NHỮNG CÂU HỎI DẪN LỐI OLYMPIANS TRÊN HÀNH TRÌNH BỒI ĐẮP BẢN SẮC VIỆT</h3>
+          <p class="card-desc">Ấn phẩm truyền thông chia sẻ góc nhìn và câu hỏi dẫn lối cho học sinh Olympia trên hành trình tìm kiếm và bồi đắp bản sắc Việt.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/p/19SnHvKqM8/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem bài viết trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-swatchbook"></i> Graphic Designer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo: Phía sau nụ cười con -->
+      <div class="project-card" data-group="design" onclick="openPhotoModal('psnccc.jpg', 'PHÍA SAU NỤ CƯỜI CON...', 'Ấn phẩm bài viết truyền thông giàu cảm xúc dành cho cộng đồng phụ huynh và học sinh Trường Phổ thông Liên cấp Olympia.', 'Graphic Designer', 'https://www.facebook.com/share/p/1NEhja1GbY/')">
+        <div class="card-media">
+          <img src="psnccc.jpg" alt="PHÍA SAU NỤ CƯỜI CON...">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">PHÍA SAU NỤ CƯỜI CON...</h3>
+          <p class="card-desc">Ấn phẩm bài viết truyền thông giàu cảm xúc dành cho cộng đồng phụ huynh và học sinh Trường Phổ thông Liên cấp Olympia.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/p/1NEhja1GbY/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem bài viết trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-swatchbook"></i> Graphic Designer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo: Album K12 Class of 2026 -->
+      <div class="project-card" data-group="design" onclick="openPhotoModal('albk12.jpg', 'Album K12 Class of 2026 Cất cánh rực rỡ', 'Album ảnh kỷ niệm và truyền thông khóa K12 Class of 2026 Trường Phổ thông Liên cấp Olympia – Cất cánh rực rỡ.', 'Graphic Designer', 'https://www.facebook.com/media/set/?set=a.1313812087450640&type=3')">
+        <div class="card-media">
+          <img src="albk12.jpg" alt="Album K12 Class of 2026 Cất cánh rực rỡ">
+          <span class="card-category-badge">Truyền Thông</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">Album K12 Class of 2026 Cất cánh rực rỡ</h3>
+          <p class="card-desc">Album ảnh kỷ niệm và truyền thông khóa K12 Class of 2026 Trường Phổ thông Liên cấp Olympia – Cất cánh rực rỡ.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/media/set/?set=a.1313812087450640&type=3" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem album trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-swatchbook"></i> Graphic Designer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo: Nghệ sĩ nhỏ trên sân khấu lớn -->
+      <div class="project-card" data-group="photography" onclick="openPhotoModal('nsn.jpg', '[Nghệ sĩ nhỏ trên sân khấu lớn]: OLYMPIANS KHỐI 1 “HỌA LỜI NON NƯỚC” QUA NHỮNG CÂU CHUYỆN NGỤ NGÔN', 'Bộ ảnh nhiếp ảnh sự kiện ghi lại những khoảnh khắc trình diễn đầy tự tin và cảm xúc của học sinh khối 1 Trường Phổ thông Liên cấp Olympia.', 'Photographer', 'https://www.facebook.com/share/p/1DZWVXMHC4/')">
+        <div class="card-media">
+          <img src="nsn.jpg" alt="[Nghệ sĩ nhỏ trên sân khấu lớn]: OLYMPIANS KHỐI 1 “HỌA LỜI NON NƯỚC” QUA NHỮNG CÂU CHUYỆN NGỤ NGÔN">
+          <span class="card-category-badge">Nhiếp Ảnh</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">[Nghệ sĩ nhỏ trên sân khấu lớn]: OLYMPIANS KHỐI 1 “HỌA LỜI NON NƯỚC” QUA NHỮNG CÂU CHUYỆN NGỤ NGÔN</h3>
+          <p class="card-desc">Bộ ảnh nhiếp ảnh sự kiện ghi lại những khoảnh khắc trình diễn đầy tự tin và cảm xúc của học sinh khối 1 Trường Phổ thông Liên cấp Olympia.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/p/1DZWVXMHC4/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem bài viết trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-camera"></i> Photographer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo: Extended Essay IB -->
+      <div class="project-card" data-group="photography" onclick="openPhotoModal('eecafe.jpg', 'EXTENDED ESSAY: KHI HỌC SINH IB BẮT ĐẦU HÀNH TRÌNH NGHIÊN CỨU ĐẦU TIÊN', 'Bộ ảnh nhiếp ảnh sự kiện ghi lại không khí làm việc và hành trình nghiên cứu đầu tiên của các học sinh chương trình IB Trường Phổ thông Liên cấp Olympia.', 'Photographer', 'https://www.facebook.com/share/p/18wyzUXPzh/')">
+        <div class="card-media">
+          <img src="eecafe.jpg" alt="EXTENDED ESSAY: KHI HỌC SINH IB BẮT ĐẦU HÀNH TRÌNH NGHIÊN CỨU ĐẦU TIÊN">
+          <span class="card-category-badge">Nhiếp Ảnh</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">EXTENDED ESSAY: KHI HỌC SINH IB BẮT ĐẦU HÀNH TRÌNH NGHIÊN CỨU ĐẦU TIÊN</h3>
+          <p class="card-desc">Bộ ảnh nhiếp ảnh sự kiện ghi lại không khí làm việc và hành trình nghiên cứu đầu tiên của các học sinh chương trình IB Trường Phổ thông Liên cấp Olympia.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/p/18wyzUXPzh/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem bài viết trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-camera"></i> Photographer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo: Ngày hội Hướng nghiệp 2026 -->
+      <div class="project-card" data-group="photography" onclick="openPhotoModal('ce.jpg', 'OLYMPIANS THPT TỪNG BƯỚC ĐỊNH HÌNH HƯỚNG ĐI TẠI NGÀY HỘI HƯỚNG NGHIỆP 2026', 'Bộ ảnh nhiếp ảnh sự kiện ghi lại hoạt động trải nghiệm và định hình hướng đi nghề nghiệp của học sinh THPT Olympia tại Ngày hội Hướng nghiệp 2026.', 'Photographer', 'https://www.facebook.com/share/p/19JTLzGqHc/')">
+        <div class="card-media">
+          <img src="ce.jpg" alt="OLYMPIANS THPT TỪNG BƯỚC ĐỊNH HÌNH HƯỚNG ĐI TẠI NGÀY HỘI HƯỚNG NGHIỆP 2026">
+          <span class="card-category-badge">Nhiếp Ảnh</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">OLYMPIANS THPT TỪNG BƯỚC ĐỊNH HÌNH HƯỚNG ĐI TẠI NGÀY HỘI HƯỚNG NGHIỆP 2026</h3>
+          <p class="card-desc">Bộ ảnh nhiếp ảnh sự kiện ghi lại hoạt động trải nghiệm và định hình hướng đi nghề nghiệp của học sinh THPT Olympia tại Ngày hội Hướng nghiệp 2026.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/p/19JTLzGqHc/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem bài viết trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-camera"></i> Photographer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo: Cổ tích tiếp nối, cảm xúc vẫn đong đầy -->
+      <div class="project-card" data-group="photography" onclick="openPhotoModal('nghệ sĩ nhỏ.jpg', '[Nghệ sĩ nhỏ trên sân khấu lớn]: CỔ TÍCH TIẾP NỐI, CẢM XÚC VẪN ĐONG ĐẦY', 'Bộ ảnh nhiếp ảnh sự kiện ghi lại những hình ảnh ngập tràn cảm xúc và nghệ thuật của học sinh Trường Phổ thông Liên cấp Olympia.', 'Photographer', 'https://www.facebook.com/share/p/1EK686VGvj/')">
+        <div class="card-media">
+          <img src="nghệ sĩ nhỏ.jpg" alt="[Nghệ sĩ nhỏ trên sân khấu lớn]: CỔ TÍCH TIẾP NỐI, CẢM XÚC VẪN ĐONG ĐẦY">
+          <span class="card-category-badge">Nhiếp Ảnh</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">[Nghệ sĩ nhỏ trên sân khấu lớn]: CỔ TÍCH TIẾP NỐI, CẢM XÚC VẪN ĐONG ĐẦY</h3>
+          <p class="card-desc">Bộ ảnh nhiếp ảnh sự kiện ghi lại những hình ảnh ngập tràn cảm xúc và nghệ thuật của học sinh Trường Phổ thông Liên cấp Olympia.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/p/1EK686VGvj/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem bài viết trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-camera"></i> Photographer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo: Showcase Sắc Việt trong em -->
+      <div class="project-card" data-group="photography" onclick="openPhotoModal('bsv.jpg', 'SHOWCASE “SẮC VIỆT TRONG EM” - HÀNH TRÌNH KHÁM PHÁ VÀ GIỮ GÌN BẢN SẮC DÂN TỘC CỦA OLYMPIANS KHỐI 2', 'Bộ ảnh nhiếp ảnh sự kiện ghi lại hành trình khám phá và giữ gìn bản sắc dân tộc của học sinh khối 2 Trường Phổ thông Liên cấp Olympia trong Showcase “Sắc Việt Trong Em”.', 'Photographer', 'https://www.facebook.com/share/p/1BjnAQ3wAs/')">
+        <div class="card-media">
+          <img src="bsv.jpg" alt="SHOWCASE “SẮC VIỆT TRONG EM” - HÀNH TRÌNH KHÁM PHÁ VÀ GIỮ GÌN BẢN SẮC DÂN TỘC CỦA OLYMPIANS KHỐI 2">
+          <span class="card-category-badge">Nhiếp Ảnh</span>
+          <div class="media-overlay">
+            <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">SHOWCASE “SẮC VIỆT TRONG EM” - HÀNH TRÌNH KHÁM PHÁ VÀ GIỮ GÌN BẢN SẮC DÂN TỘC CỦA OLYMPIANS KHỐI 2</h3>
+          <p class="card-desc">Bộ ảnh nhiếp ảnh sự kiện ghi lại hành trình khám phá và giữ gìn bản sắc dân tộc của học sinh khối 2 Trường Phổ thông Liên cấp Olympia trong Showcase “Sắc Việt Trong Em”.</p>
+
+          <div class="card-series-links" onclick="event.stopPropagation()">
+            <div class="series-buttons">
+              <a href="https://www.facebook.com/share/p/1BjnAQ3wAs/" target="_blank" rel="noopener noreferrer" class="fb-link-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+                <i class="fa-brands fa-facebook"></i> Xem bài viết trên Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-role"><i class="fa-solid fa-camera"></i> Photographer</span>
+            <span>The Olympia Schools</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <!-- Background Decorative Icons -->
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 5%; left: 2%; width: 120px; transform: rotate(-15deg);">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 8%; right: 3%; width: 80px; transform: rotate(18deg);">
+    <img src="icon/bóng đèn.png" alt="" class="bg-deco-icon" style="bottom: 10%; left: 3%; width: 90px; transform: rotate(12deg);">
+    <img src="icon/máy ảnh.png" alt="" class="bg-deco-icon" style="bottom: 12%; right: 2%; width: 110px; transform: rotate(-10deg);">
+
+    <div class="section-header">
+      <span class="section-tag">Kết nối</span>
+      <h2 class="section-title">Thông Tin Liên Hệ</h2>
+      <p class="section-subtitle">Sẵn sàng hợp tác trong các dự án sản xuất truyền thông, quay dựng video và thiết kế ấn phẩm.</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-card-glass">
+        <div class="contact-grid-two">
+          <!-- Item 1: Gmail -->
+          <a href="mailto:ndlam.work@gmail.com" class="contact-item" onclick="if(window.navigator&&window.navigator.clipboard){window.navigator.clipboard.writeText('ndlam.work@gmail.com'); showToast('Đã sao chép Gmail: ndlam.work@gmail.com!');}">
+            <div class="contact-icon email">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Gmail</span>
+              <span class="contact-val">ndlam.work@gmail.com</span>
+            </div>
+          </a>
+
+          <!-- Item 2: Số điện thoại -->
+          <a href="tel:0969647405" class="contact-item" onclick="if(window.navigator&&window.navigator.clipboard){window.navigator.clipboard.writeText('0969647405'); showToast('Đã sao chép SĐT: 0969 647 405!');}">
+            <div class="contact-icon phone">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Số điện thoại</span>
+              <span class="contact-val">0969 647 405</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Lightbox & Video Modal -->
+  <div class="modal-backdrop" id="portfolio-modal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-media-frame" id="modal-media-frame">
+        <img id="modal-img" src="" alt="Portfolio preview">
+      </div>
+      <div class="modal-details">
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <p class="modal-desc" id="modal-desc">Project Description</p>
+        <div class="modal-footer-row">
+          <div class="modal-tags" id="modal-tags">
+            <span class="skill-tag" id="modal-role">Role</span>
+          </div>
+          <div id="modal-fb-link"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container">
+    <div class="toast" id="toast">
+      <i class="fa-solid fa-circle-check"></i>
+      <span id="toast-message">Thông báo</span>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer style="position: relative;">
+    <img src="icon/máy bay.png" alt="" class="bg-deco-icon" style="top: 10px; left: 4%; width: 120px; transform: rotate(-12deg);">
+    <img src="icon/ghim.png" alt="" class="bg-deco-icon" style="top: 10px; right: 4%; width: 85px; transform: rotate(15deg);">
+    <img src="icon/lấp lánh.png" alt="" class="bg-deco-icon" style="top: 15px; left: 46%; width: 55px;">
+    <img src="icon/bút chì.png" alt="" class="bg-deco-icon" style="top: 12px; right: 25%; width: 75px; transform: rotate(-10deg);">
+    <p>© 2026 Nguyễn Duy Lâm • Student of Foreign Trade University Hanoi (FTU)</p>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
